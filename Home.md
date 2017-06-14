@@ -1,4 +1,5 @@
 #Как добавить пользователя
+
 `adduser newUser`
 
 #Как предоставлять привилегии пользователя sudo
@@ -9,12 +10,12 @@
 
 #Install Webmin
 `sudo nano /etc/apt/sources.list`     ## Now press Ctrl-W then Ctrl-V to navigate.
-
 deb http://download.webmin.com/download/repository sarge contrib
 deb http://webmin.mirror.somersettechsolutions.co.uk/repository sarge contrib
-
 Save the file by pressing Ctrl-X, then y, RETURN.
-
+`wget -q http://www.webmin.com/jcameron-key.asc -O- | sudo apt-key add -`
+sudo apt-get update
+sudo apt-get install webmin
 ## ROCKHOPPER
 tar zxvf rockhopper-0.2.b1-021.tgz   ## распаковать
 cd rockhopper-0.2.b1-021             ## перейти в папку
