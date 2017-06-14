@@ -24,6 +24,9 @@
 
 `sudo apt-get install webmin`
 
+How to restart Webmin
+`# /etc/init.d/webmin restart`
+
 
 ## ROCKHOPPER
 `tar zxvf rockhopper-0.2.b1-021.tgz`   ## распаковать
