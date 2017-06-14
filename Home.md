@@ -14,8 +14,9 @@
 
 `sudo nano /etc/apt/sources.list`     ## Now press Ctrl-W then Ctrl-V to navigate. Save the file by pressing Ctrl-X, then y, RETURN.
 
-deb http://download.webmin.com/download/repository sarge contrib
-deb http://webmin.mirror.somersettechsolutions.co.uk/repository sarge contrib
+`deb http://download.webmin.com/download/repository sarge contrib`
+
+`deb http://webmin.mirror.somersettechsolutions.co.uk/repository sarge contrib`
 
 `wget -q http://www.webmin.com/jcameron-key.asc -O- | sudo apt-key add -`
 
@@ -25,7 +26,7 @@ deb http://webmin.mirror.somersettechsolutions.co.uk/repository sarge contrib
 
 
 ## ROCKHOPPER
-tar zxvf rockhopper-0.2.b1-021.tgz   ## распаковать
+`tar zxvf rockhopper-0.2.b1-021.tgz`   ## распаковать
 cd rockhopper-0.2.b1-021             ## перейти в папку
 sudo ./install.sh                    ## запустить установку
 ip addr s dev eth0                   ## узанть айпи сервера
